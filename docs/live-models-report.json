@@ -1,0 +1,29 @@
+{
+  "startedAt": "2026-12-23T03:24:48.288Z",
+  "beforeAvailableModels": [],
+  "currentModel": "deepseek-v4.1-flash-abliterated",
+  "baseUrl": "https://needtoken.shop/v1",
+  "afterAvailableModels": [
+    "deepseek-v4.1-flash-1017",
+    "deepseek-v4.1-flash-1214",
+    "deepseek-v4.1-flash-abliterated",
+    "glm-5.3-abliterated",
+    "glm-5.3-flash-abliterated",
+    "kimi-k3.1-pro-abliterated",
+    "Qwen4-35b-abliterated"
+  ],
+  "availableModelsPersisted": true,
+  "pickerModels": [
+    "deepseek-v4.1-flash-1017",
+    "deepseek-v4.1-flash-1214",
+    "deepseek-v4.1-flash-abliterated",
+    "glm-5.3-abliterated",
+    "glm-5.3-flash-abliterated",
+    "kimi-k3.1-pro-abliterated",
+    "Qwen4-35b-abliterated"
+  ],
+  "pickerMatchesProviderList": true,
+  "unverifiedPresetStillOffered": false,
+  "currentModelStillAvailable": true,
+  "success": true
+}

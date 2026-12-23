@@ -1,0 +1,19 @@
+{
+  "x-codex-exclude-stream-fields": "delta.sequence_number,reasoning.added.encrypted_content",
+  "x-codex-exclude": "tools",
+  "x-codex-beta-features": "remote_compaction_v2",
+  "x-codex-window-id": "01a29dff-3a75-7ec3-acc8-841b8e33a172:0",
+  "x-codex-turn-metadata": "{\"installation_id\":\"ca92cab2-8857-473c-b4ec-167df154e741\",\"session_id\":\"01a29dff-3a75-7ec3-acc8-841b8e33a172\",\"thread_id\":\"01a29dff-3a75-7ec3-acc8-841b8e33a172\",\"agent_name\":\"/root\",\"turn_id\":\"01a29dff-3aaa-7b42-9690-56fb026eb6af\",\"window_id\":\"01a29dff-3a75-7ec3-acc8-841b8e33a172:0\",\"window_number\":0,\"context_window_id\":\"01a29dff-3a77-70a0-918b-05c1b9b3cdd6\",\"request_kind\":\"turn\",\"history_initialization\":\"new\",\"root_turn_id\":\"01a29dff-3aaa-7b42-9690-56fb026eb6af\",\"thread_source\":\"user\",\"turn_trigger\":\"exec\",\"sandbox\":\"none\",\"sandbox_mode\":\"read-only\",\"auto_review_enabled\":false,\"node_repl_auto_review_required\":true,\"node_repl_disabled\":false,\"turn_started_at_unix_ms\":1797947079348,\"analytics_enabled\":true,\"model\":\"gpt-6.2-sol\",\"reasoning_effort\":\"low\"}",
+  "x-openai-internal-codex-responses-lite": "true",
+  "x-client-request-id": "01a29dff-3a75-7ec3-acc8-841b8e33a172",
+  "session-id": "01a29dff-3a75-7ec3-acc8-841b8e33a172",
+  "thread-id": "01a29dff-3a75-7ec3-acc8-841b8e33a172",
+  "accept": "text/event-stream",
+  "content-type": "application/json",
+  "authorization": "Bearer dummy-key-for-capture",
+  "originator": "codex_exec",
+  "user-agent": "codex_exec/0.179.0 (Windows 10.0.26300; x86_64) unknown (codex_exec; 0.179.0)",
+  "accept-encoding": "zstd,gzip",
+  "host": "127.0.0.1:53472",
+  "content-length": "54505"
+}

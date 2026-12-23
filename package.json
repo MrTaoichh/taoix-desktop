@@ -1,0 +1,20 @@
+{
+  "name": "taoix-desktop",
+  "productName": "Taoix Desktop",
+  "version": "0.1.0",
+  "description": "A local-first coding agent desktop app modeled on the Codex Desktop workspace.",
+  "main": "main.cjs",
+  "author": "Taoix",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/launch.cjs",
+    "test": "node test/store.test.cjs && node test/agent.test.cjs",
+    "e2e": "node scripts/e2e.cjs",
+    "mock": "node scripts/mock-provider.cjs",
+    "pack": "node scripts/package.cjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^44.13.3"
+  }
+}

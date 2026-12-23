@@ -1,0 +1,86 @@
+{
+  "startedAt": "2026-12-23T03:25:08.655Z",
+  "checks": {
+    "booted": true,
+    "title": "Taoix Desktop",
+    "welcomeVisibleOnFirstRun": true,
+    "apiKeyConnectedViaWelcome": true,
+    "welcomeHiddenAfterConnect": true,
+    "availableModelsPersisted": [
+      "gpt-6.2-sol",
+      "mock-chat",
+      "taoix-mock"
+    ],
+    "modelPickerIds": [
+      "gpt-6.2-sol",
+      "mock-chat",
+      "taoix-mock"
+    ],
+    "modelPickerHasNoUnverifiedPresets": true,
+    "initialLayout": {
+      "width": 1442,
+      "height": 922,
+      "sidebarWidth": 272,
+      "mainWidth": 1170,
+      "horizontalOverflow": false,
+      "emptyVisible": true,
+      "theme": "dark",
+      "accountStatus": "已连接 · taoix-mock"
+    },
+    "approvalCardShown": true,
+    "toolApprovedAndCompleted": true,
+    "messages": [
+      {
+        "role": "user",
+        "text": "请运行一条命令，确认工具调用正常"
+      },
+      {
+        "role": "assistant",
+        "text": "Taoix\n思考过程\n运行了\nWrite-Output TAOIX_TOOL_OK\n\n命令执行成功，输出是：TAOIX_TOOL_OK。\n\n复制\n300 tokens"
+      }
+    ],
+    "activityStatus": "done",
+    "conversation": "请运行一条命令，确认工具调用正常\nTaoix\n思考过程\n运行了\nWrite-Output TAOIX_TOOL_OK\n\n命令执行成功，输出是：TAOIX_TOOL_OK。\n\n复制\n300 tokens",
+    "threadTitle": "请运行一条命令，确认工具调用正常",
+    "modelChip": "taoix-mock",
+    "permissionChip": "编辑前询问",
+    "workbenchOpen": true,
+    "fileRows": 260,
+    "settingsOpen": true,
+    "apiKeyFieldPresent": true,
+    "apiKeyNotLeakedToTitle": true,
+    "screenshotWritten": true,
+    "finalLayout": {
+      "width": 1442,
+      "height": 922,
+      "scrollWidth": 1442,
+      "bodyTextLength": 10680,
+      "visibleWorkbench": true
+    }
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/v1/responses",
+      "authorization": "Bearer sk-e2e-key",
+      "model": "taoix-mock",
+      "stream": false
+    },
+    {
+      "method": "POST",
+      "path": "/v1/responses",
+      "authorization": "Bearer sk-e2e-key",
+      "model": "taoix-mock",
+      "stream": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/responses",
+      "authorization": "Bearer sk-e2e-key",
+      "model": "taoix-mock",
+      "stream": true
+    }
+  ],
+  "consoleEvents": [],
+  "exceptions": []
+}

@@ -1,0 +1,19 @@
+{
+  "method": "POST",
+  "path": "/v1/responses",
+  "request_bytes": 54505,
+  "input_items": 7,
+  "top_level_keys": [
+    "model",
+    "stream",
+    "input",
+    "tool_choice",
+    "parallel_tool_calls",
+    "reasoning",
+    "store",
+    "include",
+    "prompt_cache_key",
+    "text",
+    "client_metadata"
+  ]
+}

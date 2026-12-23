@@ -1,0 +1,31 @@
+{
+  "startedAt": "2026-12-23T00:04:47.621Z",
+  "userDataDir": "C:\\Users\\张涛\\AppData\\Roaming\\Taoix Desktop",
+  "before": {
+    "wireApi": "responses",
+    "model": "deepseek-v4.1-flash-abliterated",
+    "baseUrl": "https://needtoken.shop/v1",
+    "threadCount": 1,
+    "threadTitles": [
+      "你好"
+    ],
+    "uiMessages": 2,
+    "lastError": "400 Bad request"
+  },
+  "afterUi": {
+    "assistantCount": 2,
+    "lastText": "Taoix\n该服务的 Responses 接口不支持 Taoix 的工具/推理字段，已自动切换到 Chat Completions。\n思考过程\n运行了\nGet-Location\n\n你好！可以，现在能正常回复。有什么需要帮忙的，直接说就行。\n\n复制\n2815 tokens",
+    "lastNotice": "该服务的 Responses 接口不支持 Taoix 的工具/推理字段，已自动切换到 Chat Completions。",
+    "lastError": "",
+    "streaming": false,
+    "modelChip": "deepseek-v4.1-flash-abliterated",
+    "topbarSub": "本地工作区"
+  },
+  "after": {
+    "wireApi": "chat",
+    "activeThreadWireApi": "chat",
+    "activeThreadTitle": "你好",
+    "assistantMessageStatus": "done"
+  },
+  "success": true
+}

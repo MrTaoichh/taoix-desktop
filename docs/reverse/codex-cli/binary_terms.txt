@@ -1,0 +1,129 @@
+
+TERM originator count(first tries) 8
+   er_idcreator_account_idforked_from_idattached_threadforked_from_ordinal_exclusivetimestamporiginatorcli_versionthread_sourcemodel_providerbase_instructionsselected_capability_rootsmemory_modehistory_modehistory_basesubagent_history_start_ordinalconte
+   ion\inject.rs          R                       R                    otel\src\auth_storage\originator.rs        R    #       "   A      R    #       #   %   exec-server\src\environment\discovery_recovery.rs       `  R    1               replaying capa
+   d while backfilling turn items for turn completion:   codex_exec-Failed to set codex exec originator override                                   ,B    --worktree is not supported with `codex exec resume`--worktree is not supported with `codex exec rev
+   s AS updated_at,\n    threads.recency_at_ms AS recency_at,\n    threads.source,\n    threads.originator,\n    threads.creator_user_id,\n    threads.creator_account_id,\n    threads.history_mode,\n    threads.thread_source,\n    threads.agent_nickname,\n    th
+
+TERM codex_cli_rs count(first tries) 2
+   ex user agent because provided suffix could not be sanitized0.179.0  /   (     ;   )      codex_cli_rs#Unable to turn originator override    into header value:   1ignoring invalid thread originator header value:   codex-tuicodex_vscodeCodex /v1/user-au
+   invalid configured tracestate value for   .  codex_desktopcodex-app-servercodex_mcp_servercodex_cli_rscodex-tuicodex_vscodecodex_execcodex-clicodex_sdk_tscodex-app-server-sdkevent otel\src\trace_context.rs:232codex_otel::trace_contextmessage     < !S  
+
+TERM User-Agent count(first tries) 8
+   ssor\security_setup.rs      R    E           L     /wham/security-setup chatgpt-account-idUser-Agentapp-server\src\request_processors\account_processor\rate_limit_resets.rs     K  R    H       @   >   error when creating settings framerollout\src\com
+   eader or placeholdersecret_env_var must not be emptyproxy secrets cannot be injected into User-Agentnetwork.mitm_hooks requires network.mitm = true network.mitm_hooks[  ].host must not be empty  network.mitm_hooks[ F].match.body is reserved for a fut
+    (signal) => { \n    const response = await fetch(url, { \n      method, \n      headers: { "User-Agent": USER_AGENT }, \n      signal, \n    }); \n    if (!response.ok || method === "HEAD") return response; \n    // Keep body reads inside both the timeout 
+   lib.request \n \n \ndef github_request(url: str, user_agent: str) -> bytes: \n    headers = {"User-Agent": user_agent} \n    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") \n    if token: \n        headers["Authorization"] = f"token {t
+
+TERM user-agent count(first tries) 8
+   ser_agent\interceptor.rs       R    y                       F                       x-amz-user-agent0  R       R                                             0 @                             + @     0 @       R    p  @     1 @    P1 @    p  @       @  
+                         2@                              2@    authorizationtransfer-encodinguser-agentAWS4-HMAC-SHA256calculated signing parameters                            @ Q                             ^3@                             ]3@    signin
+   dersQueryParamsEnabledDisabledIncludeExclude h mfj T! m  %%  U   V  !V  ~V          x-amz-user-agentmz-checksum-modex-amz-checksum-mC:\Users\runneradmin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\http-1.4.0\src\header\map.rs     R    f     
+   olsec-websocket-versionserverset-cookiestrict-transport-securitytetrailertransfer-encodinguser-agentupgradeupgrade-insecure-requestsvaryviawarningwww-authenticatex-content-type-optionsx-dns-prefetch-controlx-frame-optionsx-xss-protectionUNSIGNED-PAYL
+
+TERM OpenAI-Beta count(first tries) 6
+   r setup failed:   Responses WebSocket provider setup failedresponses_websockets=2026-02-06OpenAI-Beta       8 R                     handshake result: HTTP    reasoning header:    server model present:    immediate close code:    immediate close reason
+             (   %   `  R            1       x-oai-attestationresponses_websockets=2026-02-06OpenAI-Betax-responsesapi-include-timing-metrics`  R                L   standarddaybreak_bluedaybreak_red        [ R                <    [ R            }   \    
+   ient-request-idx-codex-routing-hint   R            1       responses_websockets=2026-02-06OpenAI-Betax-responsesapi-include-timing-metrics    R                L      R            <   *   /realtime/calls xp R                A   xp R                <   
+             (   %      R            1       x-oai-attestationresponses_websockets=2026-02-06OpenAI-Betax-responsesapi-include-timing-metrics   R                L      R                <      R            }   \   code-mode-protocol\src\session.rs        
+
+TERM originator: count(first tries) 0
+
+TERM client_version count(first tries) 8
+   accepted_deleted_linesline_fingerprintsskill_idskill_nameskill_scopeinvoke_typeclient_nameclient_versionrpc_transportexperimental_api_enabledcodex_rs_versionruntime_osruntime_os_versionruntime_archis_worktreeforked_from_thread_idnonesession_approvalexec_
+   writeStdin                                              rver.client_nameapp_server.clienr.client_version uM {       >  | KnD    8                  D       D       D       D       D    `  D    ext\queue\src\lib.rs    h  R                    ` lD    p     
+   issions` with a named profile id instead stdiounix_socketapp_server.client_nameapp_server.client_versionin-process       8E R    '       *       app.requests.queuedkeyPath must not be emptykeyPath segments must not be emptyunterminated quoted keyPath seg
+                         0  L       span=  OPTIONSGETPOSTPUTDELETEHEADTRACECONNECTPATCHmodelsclient_versionmodel_catalog_url must be an absolute URL   client_version=  filled must not become larger than initializedC:\Users\runneradmin\.cargo\registry\src\in
+
+TERM chatgpt-account-id count(first tries) 8
+   nt v2 child               F                       codex-cli        $ R            |   W   chatgpt-account-id       $ R                >    $ R                      /api/codex/accounts/check   /wham/accounts/check       $ R            ^   C   voice_modewingma
+   sors\account_processor\security_setup.rs      R    E           L     /wham/security-setup chatgpt-account-idUser-Agentapp-server\src\request_processors\account_processor\rate_limit_resets.rs     K  R    H       @   >   error when creating settings framerollo
+   =  ; body=                F                       codex-cli          R            |   W   chatgpt-account-idX-OpenAI-Fedramp         R            x   @    > R                "    > R            $   ;    > R                &   resources/list   > R            
+   rc\startup_config\oauth.rs failed to read providersThe user configuration is not writable.chatgpt-account-idapp-server\src\command_exec.rs open(failed to open thread history database:   core\src\environment_selection.rs           R    !       L          R   
+
+TERM ChatGPT-Account-Id count(first tries) 0
+
+TERM session_id count(first tries) 8
+   esource_pathdisplay_orderstatus_messagestarted_atcompleted_atduration_msrunv1v2v3realtime_session_idversionW3cTraceContexttraceparenttracestate        o R             o R    \n       environment_idEventMsgErrorWarningAuthRecoveryStartedauth_recovery_s
+   ached_input_tokenscache_write_input_tokensoutput_tokensreasoning_output_tokenstotal_tokenssession_idusageturn_token_usagethread_token_usagetotal_token_usagelast_token_usagelast_usage_includes_reasoninginforate_limitsfrom_modelto_modeltrusted_access_f
+   C:\Users\runneradmin\.cargo\git\checkouts\h3-24d7712dbc030d43\e07e694\h3\src\webtransport\session_id.rs    R    g       $   "   this pair has already been serializedagent_type "  R            2  R            7  R    \n       A  R            O  R    \n 
+   er_input_ordercompaction_outputinherited_user_messagesender_user_messagesevent_idrealtime_session_idobserved_at_mshandoff_idmodesource_event_idsprepared_url_digestdetailoriginal_data_urltimestampsaltagent_versionagent_harness_idrunning_locationsignat
+
+TERM conversation_id count(first tries) 2
+      l E    0                L E                            `  E    ApplyPatchApprovalParamsconversation_idcall_idfile_changesgrant_rootProtectionprotection_type                              E    Cybertrusted_accessBadEncodingExpired                        
+              event core\src\tools\code_mode\telemetry.rs:77codex_code_mode::timingevent.nameconversation_idcode_mode_host_duration_nsm  R               R    \n          R            a  R            E  R             , R            :  R               R        
+
+TERM prompt_cache_key count(first tries) 6
+   amservice_tierprevious_response_idtool_choiceparallel_tool_callsstorestream_optionsincludeprompt_cache_keyprompt_cache_optionsgenerateclient_metadataaccess_programsrequest_countryresponse.createContentItemProvenanceunknowndeveloper_instructionsfrom_additio
+   codexhttps://chatgpt-staging.com/backend-api/codextext_changedprompt_cache_options_changedprompt_cache_key_changedservice_tier_changedinclude_changedstream_changedstore_changedreasoning_changedparallel_tool_calls_changedtool_choice_changedtools_changedmode
+   hemaverbosityttlstreamservice_tiertool_choiceparallel_tool_callsstorestream_optionsincludeprompt_cache_keyprompt_cache_optionsclient_metadataaccess_programsrequest_countryprevious_response_idgenerateResponsesWsRequestResponseCreateresponse.createCommonPara
+   diumttlstreamservice_tiertool_choiceparallel_tool_callsreasoningstorestream_optionsincludeprompt_cache_keyprompt_cache_optionstextclient_metadataaccess_programsrequest_countrytitlereadOnlyHintdestructiveHintidempotentHintopenWorldHintinputSchemaoutputSchem
+
+TERM reasoning.effort count(first tries) 3
+   are it with Astra on your tasks \nto assess the tradeoff between quality and cost. \n \nSet `reasoning.effort` to `low`, `medium` (default), `high`, `xhigh`, or `max`. \nUse the Responses API for tool calling. Chat Completions supports requests \nwithout tools.
+   equest uses `minimal`, start with `low` and compare results on representative tasks. Use `reasoning.effort` in Responses or `reasoning_effort` in Chat Completions. \n- **Tool calling:** Use the [Responses API](https://developers.openai.com/api/docs/guides/m
+    use `configuration_update` items in standard, single-agent requests. Keep request-level `reasoning.effort` unchanged to preserve the prompt prefix for caching. Check the [compatibility limits](https://developers.openai.com/api/docs/guides/reasoning#change
+
+TERM text.verbosity count(first tries) 0
+
+TERM parallel_tool_calls count(first tries) 8
+   _window_idwindow_idcompaction_response_idlatest_token_usage_recordresume_metadatasupports_parallel_tool_callsserver_origintool_nametool_namespacenamespace_descriptiontoolopenai_file_input_optional_fieldsconnector_idconnector_nameplugin_display_namespluginIdma
+   lement   x  R    %       struct SandboxState with 5 elements        R    #       supports_parallel_tool_callsserver_origintool_nametool_namespacenamespace_descriptiontoolopenai_file_input_optional_fieldsconnector_idconnector_nameplugin_display_names   R      
+   _idstartup_timeout_secstartup_timeout_mstool_timeout_secrequiredstartup_readinesssupports_parallel_tool_callstool_input_schema_max_bytesscopesoauthoauth_resourcestruct RawMcpServerConfig with 31 elements&? R    *       struct ModelProviderCapabilities with 3 
+   strictschemaverbosityformatmediumttlmodelstreamservice_tierprevious_response_idtool_choiceparallel_tool_callsstorestream_optionsincludeprompt_cache_keyprompt_cache_optionsgenerateclient_metadataaccess_programsrequest_countryresponse.createContentItemProvenanc
+
+TERM instructions count(first tries) 8
+          7               %               333333 ?        <multi_agent_mode>              er_instructions><managed_develop<multi_agent_rol0       P               S        s       ` |c5   e{  jb   , b  d        K  -  c{        }        &              t_pol
+   ationModemodesettings    g R             g R            Settingsreasoning_effortdeveloper_instructions  Ed R             g R             h R            AutoCompactTokenLimitScopetotalbody_after_prefixjh R            oh R            ReasoningSummaryauto
+   eseffortsummaryGitInfocommit_hashbranchrepository_urluncommittedChangesbaseBranchcommitshainstructionsfindingsoverall_correctnessoverall_explanationoverall_confidence_scorebodyconfidence_scoreprioritycode_locationabsolute_file_pathline_rangestartendInt
+   orked_from_ordinal_exclusivetimestamporiginatorcli_versionthread_sourcemodel_providerbase_instructionsselected_capability_rootsmemory_modehistory_modehistory_basesubagent_history_start_ordinalcontext_windowgitstateuser_shellunified_exec_startupunified_
+
+TERM store count(first tries) 8
+   f   `   H  (        A 6   A 6   1  4   H        I           @    v     @   o Z       H ad storeI D$.H      H      A 6    4   H  H  H) H         H  H9 tDI  I   H   H =i   H  R             H   I  t H ~  t L &  H  1 M      H      H       t       H 
+           I N I F(H9   Y   I  H  H  D  D  I  :      M     t   I F(L   I  H  I   u      H  H storeProH1 H K H roductIdH1 H        H         o   I N I F(H9   H   I  H  H  D  D  I  :  K   M         I F(L   I  H  I   u      H  H packageIH1 H K H Ident
+      H      A >             $   A 7   1  -   H     &       '\n  @      '\n  @   o f '\n    H restoredH  8   H H/f v  7   H      A 0A     I       7   H      H  p   H  `   L  @    ~   H      L  8   H            H      H  p   A      3                   
+   neradmin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\h2-0.4.19\src\proto\streams\store.rs       31 R    n           3     :@    (                 ?@      ?@      ?@    C:\Users\runneradmin\.cargo\registry\src\index.crates.io-1949cf8c6b5
+
+TERM stream count(first tries) 8
+     H           H       _ I  H M` 5 u A 7   1      H  tp    1    @    i1    @    N1     H l streamH H/H Ex    H E`7   H EhH Ep7   L E`H  H       H  H      [_^A\A]A^A_]       7      ;   f H T$ UAWAVAUATVWSH  (H      H E`H   t    u H      H EhH UpL E
+   (             (             (            H      H      A     1      H    u             H  streamsH H H          H          H      H          H      L      H  (     Pe                 ) P    ) `     6    H  p     mq       A     1      H           
+                    ) P    ) `     6    H  p     mq       A     1      H           A      H  streamsH H H          H          H      H          H      L      H  (     Oe                 ) P    ) `     6    H  p     kq  H      H  H     )   H       El
+   (             (             (            H      H      A     1      H                  H  streamsH H H          H          H      H          H      L      H  (     Ne                 ) P    ) `     6    H  p    )kq  L  (    |   L  X   H  N_  L  w
+
+TERM include count(first tries) 8
+                VH   H  I H H         L   f7 Ic  L     curs3\nD  J A  or  A         @       H includeOH3\nI eOutputsL3J I  us @   cH turnLimiH3\nD  J I  tI  uR @   BH threadIdH9\nu= @   -  o   oJ f t h 2 f t p 2 f   f         u  @  1   H   ^ L   X3 A    
+    H H            H  I   I         H  $$  Nc  I  A    \n  se    R   tf           H H       H include_H3\n R H  onlyH           H H        inhe3\nA eritD3B A         excl3\nA ludeD3B A         filt3\nA tersD3B A  ul   H H         o   oJ f t C   f t K   f 
+    t ,   f   f   =           A         o   oJ f t     f t     f   f   =           A       H include_H3 I e_imagesL3J I  up A   Z  o   oJ f t t   f t |   f   f   =    uB A   ,  o   oJ f t     f t     f   f   =    u  A  H      H  H  0^ H D$     L     
+    H    @a < t H    u H O   o f t   ~I f t f   f           y   H O H W(H   t/H     a   H  I include_L1  I H  onlyH    >    <  A filtD1 D A A tersE1 A  t+  A exclD1  I A ludeD1           8        \n1 8       I   H  0   L   ( @    ( P   H      [_^A\A]A
+
+TERM jsonl count(first tries) 8
+       #   H  @   H     \n   L  8   H rollout-I9        .jsoA3D  A  L    nl    t/H  \n      H .jsonl.zI3D  A  L  H  st  H        I      I W H         L  `   A       H  \n      H .jsonl.zI3D  A  L  H  st  H        I      M      H        1=             
+       H .jsonl.zI3D  A  L  H  st  H        I      I W H         L  `   A       H  \n      H .jsonl.zI3D  A  L  H  st  H        I      M      H        1=                 ) @    ) 0    (     L  `   A   $x    ( P    ( `    ( p    (     A   $h   A   $X
+           H      H     \n   L      H rollout-I9        .jsoA3D  A  L    nl    t/H  \n      H .jsonl.zI3D  A  L  H  st  H        I      I W H     CS\n L  P   A       H  \n      H .jsonl.zI3D  A  L  H  st  H        I      M      H  8            8      H
+       H .jsonl.zI3D  A  L  H  st  H        I      I W H     CS\n L  P   A       H  \n      H .jsonl.zI3D  A  L  H  st  H        I      M      H  8            8      H    )      )      ( 0\n  L  P   A   $x    (      (  \n   (  \n   (  \n  A   $h   A   $X
+
+TERM rollout- count(first tries) 8
+       I W H    7    L  `   I      M      H  0      n   0      #   H  @   H     \n   L  8   H rollout-I9        .jsoA3D  A  L    nl    t/H  \n      H .jsonl.zI3D  A  L  H  st  H        I      I W H         L  `   A       H  \n      H .jsonl.zI3D  A  L  H
+        H  H        \   I  H  P   H     l   P    u H       5   H  `    H            H  X   H rollout-H9       H N(H V0L FHL NP  S     H      u H NHH VP        H            H  0   H H@H H H H(H   '        H VHL FPH ^`H     \n  H             H  0   H  P 
+   ,   H             L  L   S    H  t I  H      H                n   H       s E1   H      H rollout-H9 A   H       t    l  H  1 M     m  E    >   H F H ^ H      H B H ^  "   L  `   L      H  8       H  @       H  H       H         `H  8   H      H   
+       I W H      R\n L  P   I      M      H       I 8              H      H     \n   L      H rollout-I9        .jsoA3D  A  L    nl    t/H  \n      H .jsonl.zI3D  A  L  H  st  H        I      I W H     CS\n L  P   A       H  \n      H .jsonl.zI3D  A  L  H
+
+TERM codex_home count(first tries) 8
+   ed_sandbox_levelcurrent_userthe following required argument was not provided: current_usercodex_homeMigrateNfsDbCommandSTAGING_DIRUse a local directory with space for the database and WAL files. The default is the system temporary directorystaging-di
+   ged Windows proxy route is missing its restricting SID/windows sandbox: failed to resolve codex_home:            @                    `  C       C       C     invalid exec cwd:    invalid sandbox cwd:   command args are empty      A R                
+   alidationServiceduration      PV @                     7 C    InitializeResponseuser_agentcodex_homeplatform_familyplatform_os                        P  C    CodexHomestoreCreateDirOpenacquire_timeoutLock   C8C                    0W Q     C8C        
+   uto_reviewbrowser_usecomputer_useshell_environment_policyallow_login_shellallow_symlinked_codex_homesandbox_workspace_writedefault_permissionspermissionsnotifyinstructionsdeveloper_instructionscompact_promptforced_chatgpt_workspace_idforced_login_met
+
+TERM CODEX_HOME count(first tries) 8
+   pointlayoutVersion codex-  .exe the CLI package does not match this platform or executableCODEX_HOME must be outside the source CLI packagedaemon selection changed; retry the commandapp server is running but is not managed by codex app-server daemon#
+   c\cloud_config.rs       \n  R                    \n  R            1       failed to resolve CODEX_HOMEfailed to resolve current directoryfailed to load bootstrap configurationfailed to resolve cloud configuration authenticationfailed to initialize clou
+          ^   8    8 R            R        8 R                    failed to load Codex configCODEX_HOMElog dirsqlite home  8 R            i   O   state paths and databases are inspectablesome database integrity checks exceeded their time limitstate data
+   using defaults  PF R            3   %   +Ignoring deprecated managed config file at     ; CODEX_HOME/managed_config.toml is no longer supported on Windows. Use %ProgramData%\OpenAI\Codex\requirements.toml for enforced settings or config.toml for defa
+auth auth_mode type str len 7
+auth OPENAI_API_KEY type NoneType len 4
+auth tokens {...}
+   token field: id_token len 1912
+   token field: access_token len 1876
+   token field: refresh_token len 211
+   token field: account_id len 36
+auth last_refresh type str len 30

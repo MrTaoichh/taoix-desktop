@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+npm-cache/
+
+# Build output and installers
+release/
+.electron-cache/
+
+# Test / local runtime data
+.e2e-data/
+debug-data/
+electron-smoke/
+test-tmp/
+
+# Local config and secrets (real data lives in %APPDATA%\Taoix Desktop)
+.env
+.env.*
+settings.json
+threads.json
+
+# Logs and OS files
+*.log
+!docs/reverse/codex-cli/app-server-handshake.log
+.DS_Store
+Thumbs.db
